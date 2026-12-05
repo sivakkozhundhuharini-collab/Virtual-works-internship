@@ -1,0 +1,93 @@
+ # 🎯 Number Guessing Game using C++
+
+**Virtual Works Internship – Task 2**
+
+**Task ID:** task2
+
+## 📌 Project Overview
+
+The Number Guessing Game is a simple interactive C++ console application in which the computer randomly selects a number between 1 and 100. The user attempts to guess the number with the help of hints.
+
+## 🎯 Objective
+
+To develop an interactive guessing game using C++ and understand random number generation, loops and conditional statements.
+
+## ✨ Features
+
+- Random number generation
+- User-friendly console interface
+- Too High and Too Low hints
+- Repeated guessing until the correct answer
+- Attempt counter
+- Input validation
+- Congratulation message
+
+## 🛠️ Technologies Used
+
+- Programming Language: C++
+- Compiler: GCC / G++
+- IDE: Visual Studio Code
+
+## 📚 Concepts Used
+
+- Variables and Data Types
+- Random Number Generation
+- If-Else Statements
+- Do-While Loop
+- Input and Output
+- Conditional Logic
+
+## ▶️ How to Run
+
+**Compile:**
+
+```bash
+g++ main.cpp -o guessing_game
+```
+
+**Run:**
+
+```bash
+./guessing_game
+```
+
+## 🖥️ Sample Output
+
+```text
+--------- NUMBER GUESSING GAME ---------
+
+Guess a number between 1 and 100.
+
+Enter your guess: 30
+Too Low! Try again.
+
+Enter your guess: 75
+Too High! Try again.
+
+Enter your guess: 50
+Congratulations! You guessed correctly.
+
+Correct Number: 50
+Total Attempts: 3
+
+Thank you for playing!
+```
+
+*Note: Sample output is illustrative. The actual secret number is generated randomly.*
+
+## 🎓 Learning Outcomes
+
+- Learned random number generation in C++.
+- Practiced loops and conditional statements.
+- Improved logical thinking and problem-solving skills.
+- Understood user input validation.
+
+## Internship Details
+
+- Organization: Virtual Works
+- Task: 2
+- Task ID: task2
+- Project: Number Guessing Game
+- Language: C++
+
+Developed as part of my Virtual Works Internship.
